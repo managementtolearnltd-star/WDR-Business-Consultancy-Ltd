@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accessibility</title><link rel="icon" type="image/png" href="assets/img/favicon.png">
+<style>
+/* VOICE: plain, formal policy. IDEA: a well-set memo. PICTURE: none, the text is the page.
+   COLOUR and TYPE: black on white, game green for headings; system sans. LAYOUT: one calm column. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1714);--ink:light-dark(#111,#e8efe9);--h:light-dark(#00463c,#9fe0c8);--soft:light-dark(#555,#a9b8b0);--note:light-dark(#fff6dc,#3a3010)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.05;margin:0 0 6px;color:var(--h);text-wrap:balance}
+h2{font-size:21px;margin:32px 0 6px;color:var(--h)}
+.meta{color:var(--soft);font-size:15px}
+.ph{background:var(--note);border-radius:4px;padding:0 4px;font-weight:600}.note{background:var(--note);border-radius:10px;padding:12px 14px;font-size:15px;margin:18px 0}
+ul{padding-left:1.2em}
+</style>
+</head>
+<body>
+<main><p style="margin:0 0 18px"><a href="index.html" style="color:var(--h);font-weight:600">← Money Short Puzzle Game</a></p>
+<h1>Accessibility statement</h1>
+<p class="meta">Money Short Puzzle Game · Last reviewed: 25 November 2026</p>
+<p>We want everyone to be able to play and learn with Money Short Puzzle Game. This statement covers the iOS and Android apps and this website.</p>
+<h2>What the app does</h2>
+<ul>
+<li>Large tap targets throughout the game.</li>
+<li>Every coloured layer also carries a text label, so topics never depend on colour alone.</li>
+<li>Jars have screen-reader labels (VoiceOver on iOS, TalkBack on Android).</li>
+<li>Animations are reduced when your phone's reduce-motion setting is on.</li>
+<li>No timers and no penalties, so players can take as long as they need.</li>
+<li>Undo, Restart and Hint are always available.</li>
+</ul>
+<h2>This website</h2>
+<p>The site uses semantic headings, text alternatives for images, visible keyboard focus and a playable demo that works with a keyboard and a screen reader.</p>
+<h2>Known limits</h2>
+<p>We are still testing the app with a full range of assistive technology. If something doesn't work for you, please tell us.</p>
+<h2>Feedback and contact</h2>
+<p>Email <a href="mailto:mario@wdr-uk.com">mario@wdr-uk.com</a>. We aim to reply within five working days.</p>
+<p>WDR Business Consultancy Ltd</p>
+</main>
+</body>
+</html>
